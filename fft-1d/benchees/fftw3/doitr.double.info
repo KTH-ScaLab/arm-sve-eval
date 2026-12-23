@@ -1,0 +1,44 @@
+(
+(cc "gcc -O3 -fomit-frame-pointer -Wall -W -Wcast-qual -Wpointer-arith -Wcast-align -pedantic -fstrict-aliasing  ")
+(cxx "c++ -g -O2")
+(f77 "gfortran -g -O2")
+(name "fftw3-r2r")
+(version "fftw-3.3.10")
+(fftw-cc "gcc -O3 -Ofast  -fomit-frame-pointer -mtune=native -fstrict-aliasing -fno-schedule-insns")
+(fftw-codelet-optim "")
+(package "FFTW 3")
+(year "2003")
+(author "Matteo Frigo")
+(author "Steven G. Johnson")
+(email "fftw@fftw.org")
+(url "http://www.fftw.org")
+(url-was-valid-on "Fri Mar 28 18:46:22 EST 2003")
+(language "C")
+(language "Objective Caml")
+(notes "Using halfcomplex transform interface (R2HC/HC2R kinds).")
+(copyright "Copyright (c) 2003 Matteo Frigo
+Copyright (c) 2003 Massachusetts Institute of Technology
+
+This program is free software; you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation; either version 2 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program; if not, write to the Free Software
+Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
+")
+(bibitem "M. Frigo and S. G. Johnson, FFTW: An adaptive software architecture for the FFT, Proc. ICASSP 3, 1381-1384 (1998)")
+(benchmark-precision "double")
+(time-min 1.04858)
+(benchmark-date "Mon Nov  4 05:59:58 PM CET 2024")
+(benchmark-user "ruimins")
+(load-average " 17:59:58 up 60 days,  7:39,  1 user,  load average: 1.20, 1.01, 0.90")
+(hostname "gh01")
+(progname "/home/ruimins/fft/benchfft-3.1/benchees/fftw3/doitr")
+)

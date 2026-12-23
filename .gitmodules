@@ -1,0 +1,6 @@
+[submodule "submodule/darknet"]
+	path = submodule/darknet
+	url = https://github.com/pjreddie/darknet.git
+[submodule "submodule/batched-qsim-ve"]
+	path = submodule/batched-qsim-ve
+	url = https://github.com/keichi/batched-qsim-ve.git

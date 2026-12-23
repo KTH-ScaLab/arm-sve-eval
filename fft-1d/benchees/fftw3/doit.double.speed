@@ -1,0 +1,20 @@
+fftw3 dcif 8192 the iteration time: 32768 
+11418 4.6634918e-05 0.128952
+test
+Num events captured: 6
+Instruction retired: 356277655919
+LLC cache miss: 23165
+Memory access read: 78166605165
+Backend stall cycles: 11080764223
+Cycles: 79828262390
+Float-point operation: 191447143850 
+fftw3 dcif 16384 the iteration time: 16384 
+11039 0.00010389752 0.183647
+test
+Num events captured: 6
+Instruction retired: 368698513299
+LLC cache miss: 31885564
+Memory access read: 81754269069
+Backend stall cycles: 15275992860
+Cycles: 88845110976
+Float-point operation: 202769218160 
